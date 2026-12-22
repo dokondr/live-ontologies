@@ -24,6 +24,9 @@ Large language models (LLMs) can compile raw documents into readable, interlinke
 4. **Deterministic Consolidation & Validation (`ontology_validation.py`):** Reconstructs canonical nodes and edges from verified inputs, preserves source-attributed descriptions and provenance separately from LLM summaries, rejects unsupported LLM-proposed edges, and validates graph integrity against the schema.
 5. **Markdown Wiki & Static Site Export (`Graph&Wiki.ipynb`):** Generates interlinked entity pages with forward relations and reverse backlinks for browsing in Obsidian or publishing on the web ([Live Presocratics Wiki](https://dokondr.github.io/live-ontologies-wiki/)).
 
+I created Presocratics Wiki with Live Ontologies to test the idea of evolving ontologies with appearance of new texts  by LLM.
+
+
 ---
 
 ## Architecture Pipeline
