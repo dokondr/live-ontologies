@@ -8,7 +8,7 @@ dokondr@gmail.com
 Live Ontologies Repository:   
 https://github.com/dokondr/live-ontologies 
 
-Live Ontologies Presocratics Wiki:
+Presocratics Wiki with Live Ontologies :
 https://dokondr.github.io/live-ontologies-wiki/ 
 
 Live Ontologies paper:
