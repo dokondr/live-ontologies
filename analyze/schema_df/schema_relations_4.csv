@@ -1,0 +1,16 @@
+edge_type,description,source_type,target_type
+influences,One philosopher has an intellectual influence on another philosopher.,Philosopher,Philosopher
+proposes,A philosopher formulates or puts forward a philosophical idea.,Philosopher,Idea
+critiques,A philosopher critiques or argues against a philosophical idea.,Philosopher,Idea
+belongs_to_school,A philosopher is a member of or associated with a philosophical school.,Philosopher,School
+idea_in_school,An idea originates within or is characteristic of a particular philosophical school.,Idea,School
+associated_with_period,An idea is linked to a specific historical period.,Idea,Period
+teacher_of,A philosopher serves as the teacher or mentor of another philosopher.,Philosopher,Philosopher
+active_in_period,A philosopher's primary period of activity.,Philosopher,Period
+fragment_of,A fragment is a piece of the work of a philosopher.,Fragment,Philosopher
+cites,A testimony cites or reports a fragment or idea of a philosopher.,Testimony,Philosopher
+reports,A testimony reports a philosophical idea or concept.,Testimony,Idea
+embodies,A fragment embodies (contains) a philosophical idea.,Fragment,Idea
+recorded_in,A philosopher is recorded in a textual collection such as DK or LM.,Philosopher,TextCollection
+fragment_in_collection,A fragment appears within a particular textual collection.,Fragment,TextCollection
+testimony_in_collection,A testimony appears within a particular textual collection.,Testimony,TextCollection

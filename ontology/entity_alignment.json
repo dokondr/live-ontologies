@@ -1,0 +1,793 @@
+{
+  "alignment": {
+    "matches": [
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Thales",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Thales",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Thales",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both represent the same historical philosopher."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Anaximander",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Anaximander",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Anaximander",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both refer to the Milesian thinker who posited the apeiron."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Anaximenes",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Anaximenes",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Anaximenes",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both refer to the Milesian who proposed air as arche."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Heraclitus",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Heraclitus",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Heraclitus",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both describe the philosopher of fire and perpetual change."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Xenophanes",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Xenophanes",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Xenophanes",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both denote the critic of anthropomorphic gods."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Parmenides",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Parmenides",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Parmenides",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both are the founder of the Eleatic tradition."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Zeno of Elea",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Zeno",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Zeno",
+          "type": "Philosopher",
+          "aliases": [
+            "Zeno of Elea"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Both refer to the Eleatic philosopher known for paradoxes; name variation is an alias."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Melissus",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Melissus",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Melissus",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both are Eleatic defenders of Parmenides."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Anaxagoras",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Anaxagoras",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Anaxagoras",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both introduce Nous as a cosmic ordering principle."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Empedocles",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Empedocles",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Empedocles",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both propose four roots plus Love and Strife."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Leucippus",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Leucippus",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Leucippus",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both early atomist."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Democritus",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Democritus",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Democritus",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; both develop atomist theory."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Philosopher",
+            "name": "Pythagoras",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Philosopher",
+            "name": "Pythagoras",
+            "schema_source": "Presocratics-In-Brief"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Pythagoras",
+          "type": "Philosopher",
+          "aliases": [],
+          "schema_source": [
+            "Presocratics-In-Brief"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Identical name and description; founder of Pythagorean tradition."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "School",
+            "name": "Milesian school",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "MilesianSchool",
+            "name": "MilesianSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "canonical_entity": {
+          "name": "MilesianSchool",
+          "type": "MilesianSchool",
+          "aliases": [
+            "Milesian school"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief",
+            "Presocratics-IEP"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Both designate the same early Presocratic group of Thales, Anaximander, Anaximenes."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "School",
+            "name": "Eleatic school",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "EleaticSchool",
+            "name": "EleaticSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "canonical_entity": {
+          "name": "EleaticSchool",
+          "type": "EleaticSchool",
+          "aliases": [
+            "Eleatic school"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief",
+            "Presocratics-IEP"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Both refer to the tradition founded by Parmenides."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "School",
+            "name": "Pythagorean school",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "PythagoreanSchool",
+            "name": "PythagoreanSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "canonical_entity": {
+          "name": "PythagoreanSchool",
+          "type": "PythagoreanSchool",
+          "aliases": [
+            "Pythagorean school"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief",
+            "Presocratics-IEP"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Both denote the tradition founded by Pythagoras."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "School",
+            "name": "Sophist school",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "SophistSchool",
+            "name": "SophistSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "canonical_entity": {
+          "name": "SophistSchool",
+          "type": "SophistSchool",
+          "aliases": [
+            "Sophist school"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief",
+            "Presocratics-IEP"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Both represent the group of itinerant teachers known for relativism."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Anthropomorphic gods",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "DivineConcept",
+            "name": "AnthropomorphicGods",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "canonical_entity": {
+          "name": "AnthropomorphicGods",
+          "type": "DivineConcept",
+          "aliases": [
+            "Anthropomorphic gods"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief",
+            "Presocratics-IEP"
+          ]
+        },
+        "confidence": 1.0,
+        "reason": "Both describe the same concept that gods are portrayed in human form; the idea is critiqued by Xenophanes."
+      },
+      {
+        "decision": "same_entity",
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Apeiron as arche",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Principle",
+            "name": "Indefinite",
+            "schema_source": "Presocratic-Philosophy-SEP"
+          }
+        ],
+        "canonical_entity": {
+          "name": "Indefinite",
+          "type": "Principle",
+          "aliases": [
+            "Apeiron as arche",
+            "apeiron"
+          ],
+          "schema_source": [
+            "Presocratics-In-Brief",
+            "Presocratic-Philosophy-SEP"
+          ]
+        },
+        "confidence": 0.95,
+        "reason": "Both refer to the boundless substrate (apeiron) posited by Anaximander as the primary principle."
+      }
+    ],
+    "distinct": [
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Water as arche",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Element",
+            "name": "Water",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "The idea proposes water as the arche; the element represents water itself.",
+        "reason": "One is a doctrinal proposition, the other is the material element; they are not the same entity.",
+        "confidence": 0.9
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Air as arche",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Element",
+            "name": "Air",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "The idea claims air as the arche; the element is the physical substance air.",
+        "reason": "Doctrinal concept versus material element.",
+        "confidence": 0.9
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Fire as arche",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Element",
+            "name": "Fire",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "The idea states fire is the arche; the element denotes the substance fire.",
+        "reason": "Conceptual proposal versus material element.",
+        "confidence": 0.9
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Numbers as fundamental",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "PythagoreanSchool",
+            "name": "PythagoreanSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "Numbers as the underlying principle is the central doctrine of the Pythagorean school.",
+        "reason": "Idea is a doctrinal claim; school is an organized group holding that claim.",
+        "confidence": 0.85
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Being is one and unchanging",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "EleaticSchool",
+            "name": "EleaticSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "The doctrine of unchanging being is the core teaching of the Eleatic school.",
+        "reason": "Idea expresses the school's philosophical position.",
+        "confidence": 0.85
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Philosophical relativism",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "SophistSchool",
+            "name": "SophistSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "Relativism is the hallmark doctrine of the Sophist tradition.",
+        "reason": "Idea describes a philosophical stance; the school embodies that stance.",
+        "confidence": 0.85
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Four roots and Love and Strife",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "PluralistSchool",
+            "name": "PluralistSchool",
+            "schema_source": "Presocratic-Philosophy-SEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "The four-element theory with Love and Strife is the main doctrine of the pluralist school.",
+        "reason": "Idea is a doctrinal formulation; the school is the group that proposes it.",
+        "confidence": 0.85
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Atomism",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "AtomistSchool",
+            "name": "AtomistSchool",
+            "schema_source": "Presocratics-IEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "Atomism is the central theory of the Atomist school.",
+        "reason": "Idea expresses the theoretical framework; the school is the community of its proponents.",
+        "confidence": 0.9
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Atomism",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Atom",
+            "name": "Atom",
+            "schema_source": "Presocratic-Philosophy-SEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "Atomism posits indivisible atoms, which are represented by the Atom entity.",
+        "reason": "Idea is the theoretical claim; Atom is the concrete element of that claim.",
+        "confidence": 0.9
+      },
+      {
+        "entities": [
+          {
+            "ontology": "Initial",
+            "type": "Idea",
+            "name": "Atomism",
+            "schema_source": "Presocratics-In-Brief"
+          },
+          {
+            "ontology": "Consolidated",
+            "type": "Void",
+            "name": "Void",
+            "schema_source": "Presocratic-Philosophy-SEP"
+          }
+        ],
+        "relatedness": "related",
+        "relationship": "Atomism also asserts the existence of void, represented by the Void entity.",
+        "reason": "Idea includes both atoms and void as fundamental; Void is a component of that theory.",
+        "confidence": 0.9
+      }
+    ],
+    "unmatched": {
+      "Initial": [
+        {
+          "type": "Philosopher",
+          "name": "Socrates",
+          "schema_source": "Presocratics-In-Brief"
+        },
+        {
+          "type": "Idea",
+          "name": "Numbers as fundamental",
+          "schema_source": "Presocratics-In-Brief"
+        },
+        {
+          "type": "Idea",
+          "name": "Being is one and unchanging",
+          "schema_source": "Presocratics-In-Brief"
+        }
+      ],
+      "Consolidated": [
+        {
+          "type": "Philosopher",
+          "name": "Protagoras",
+          "schema_source": "Presocratics-In-Brief"
+        },
+        {
+          "type": "Philosopher",
+          "name": "Gorgias",
+          "schema_source": "Presocratics-In-Brief"
+        },
+        {
+          "type": "Philosopher",
+          "name": "Antiphon",
+          "schema_source": "Presocratics-In-Brief"
+        },
+        {
+          "type": "Idea",
+          "name": "Mind"
+        },
+        {
+          "type": "Idea",
+          "name": "Logos"
+        }
+      ]
+    },
+    "unresolved": [],
+    "validation": {
+      "all_input_nodes_accounted_for": true,
+      "duplicate_assignments": [],
+      "invalid_target_classes": [],
+      "issues": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+edge_type,description,source_type,target_type
+member_of,The philosopher is a member of or associated with a philosophical school.,Philosopher,School
+belongs_to,The idea is part of the doctrine of a particular school.,Idea,School
+proposes,The philosopher proposes or puts forward an idea or principle.,Philosopher,Idea
+argues,The philosopher argues in favor of or against an idea.,Philosopher,Idea
+develops,"The philosopher develops, formulates, or expands an idea.",Philosopher,Idea
+influences,One philosopher has an intellectual influence on another philosopher.,Philosopher,Philosopher
+critiques,"The philosopher critiques, rejects, or challenges an idea.",Philosopher,Idea
+believes_in,The philosopher expresses a belief concerning a divine or metaphysical concept.,Philosopher,Idea
+posits_element,The philosopher proposes a fundamental element as the primary constituent of the cosmos.,Philosopher,Element

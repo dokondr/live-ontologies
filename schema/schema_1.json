@@ -1,0 +1,87 @@
+{
+  "schema": {
+    "name": "Presocratics-In-Brief",
+    "updated": [],
+    "entities": [
+      {
+        "name": "Person",
+        "description": "A human individual.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "Philosopher",
+        "description": "A person recognized as a philosopher or philosophical thinker.",
+        "parent": "Person",
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "School",
+        "description": "An organized group or tradition of philosophers sharing common doctrines or methods.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "Idea",
+        "description": "A philosophical concept, principle, theory, or proposed element.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      }
+    ],
+    "relations": [
+      {
+        "edge_type": "member_of",
+        "description": "The philosopher is a member of or associated with a philosophical school.",
+        "source_type": "Philosopher",
+        "target_type": "School",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "belongs_to",
+        "description": "The idea is part of the doctrine of a particular school.",
+        "source_type": "Idea",
+        "target_type": "School",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "proposes",
+        "description": "The philosopher proposes or puts forward an idea or principle.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "argues",
+        "description": "The philosopher argues in favor of or against an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "develops",
+        "description": "The philosopher develops, formulates, or expands an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "influences",
+        "description": "One philosopher has an intellectual influence on another philosopher.",
+        "source_type": "Philosopher",
+        "target_type": "Philosopher",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "critiques",
+        "description": "The philosopher critiques, rejects, or challenges an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      }
+    ]
+  }
+}

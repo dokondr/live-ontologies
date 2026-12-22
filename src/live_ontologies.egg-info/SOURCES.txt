@@ -1,0 +1,7 @@
+pyproject.toml
+src/live_ontologies/__init__.py
+src/live_ontologies/schema.py
+src/live_ontologies.egg-info/PKG-INFO
+src/live_ontologies.egg-info/SOURCES.txt
+src/live_ontologies.egg-info/dependency_links.txt
+src/live_ontologies.egg-info/top_level.txt

@@ -1,0 +1,21 @@
+name,description,parent,aliases
+Person,A human individual.,,
+Philosopher,A person recognized as a philosopher or philosophical thinker.,Person,
+School,An organized group or tradition of philosophers sharing common doctrines or methods.,,
+Idea,"A philosophical concept, principle, theory, or proposed element.",,
+MilesianSchool,"The early Presocratic group consisting of Thales, Anaximander, and Anaximenes, focused on naturalistic explanations of the cosmos.",School,
+EleaticSchool,"The Presocratic tradition founded by Parmenides and continued by Zeno and Melissus, emphasizing monism and the nature of being.",School,
+PythagoreanSchool,"The tradition associated with Pythagoras and his followers, emphasizing number, harmony, and the transmigration of souls.",School,
+AtomistSchool,The Presocratic school of Democritus (and Leucippus) that posits indivisible atoms moving in a void.,School,
+SophistSchool,"The group of itinerant teachers and rhetoricians such as Protagoras, Gorgias, and Antiphon, known for argumentative relativism.",School,
+Element,"Fundamental material constituents (e.g., water, air, fire, earth, boundless) proposed by Presocratic thinkers.",Idea,
+Force,Natural principles such as Love or Strife that cause combination or separation of elements.,Idea,
+DivineConcept,"Concepts relating to gods, divinity, or the divine as discussed by Presocratic philosophers.",Idea,
+Principle,A fundamental underlying principle (archē) posited by Presocratic thinkers to explain the nature of the cosmos.,Idea,archē
+Indefinite,"The notion of an indefinite, boundless substratum (apeiron) offered by Anaximander as the primary source of all things.",Principle,apeiron
+Mind,"The intelligent, ordering principle (Nous) that initiates motion in the universe, as described by Anaxagoras and later thinkers.",Idea,Nous
+Logos,"A rational, law‑like principle governing the cosmos, frequently invoked by Heraclitus and Parmenides.",Idea,
+Soul,"The animating principle (psyche) responsible for life, movement, and intellect in living beings.",Idea,psyche
+Void,"The empty space that separates atoms, considered a real entity by the atomists.",Idea,
+Atom,Indivisible solid units of matter posited by Democritus and Leucippus as the ultimate building blocks of reality.,Idea,
+PluralistSchool,A school represented by Anaxagoras and Empedocles that emphasizes a plurality of substances and forces in explaining the cosmos.,School,

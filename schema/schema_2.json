@@ -1,0 +1,184 @@
+{
+  "schema": {
+    "name": "Presocratics-IEP",
+    "updated": [
+      "Presocratics-In-Brief",
+      "Presocratics-IEP"
+    ],
+    "entities": [
+      {
+        "name": "Person",
+        "description": "A human individual.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "Philosopher",
+        "description": "A person recognized as a philosopher or philosophical thinker.",
+        "parent": "Person",
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "School",
+        "description": "An organized group or tradition of philosophers sharing common doctrines or methods.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "Idea",
+        "description": "A philosophical concept, principle, theory, or proposed element.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "MilesianSchool",
+        "description": "The early Presocratic group consisting of Thales, Anaximander, and Anaximenes, focused on naturalistic explanations of the cosmos.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "EleaticSchool",
+        "description": "The Presocratic tradition founded by Parmenides and continued by Zeno and Melissus, emphasizing monism and the nature of being.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "PythagoreanSchool",
+        "description": "The tradition associated with Pythagoras and his followers, emphasizing number, harmony, and the transmigration of souls.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "AtomistSchool",
+        "description": "The Presocratic school of Democritus (and Leucippus) that posits indivisible atoms moving in a void.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "SophistSchool",
+        "description": "The group of itinerant teachers and rhetoricians such as Protagoras, Gorgias, and Antiphon, known for argumentative relativism.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "Element",
+        "description": "Fundamental material constituents (e.g., water, air, fire, earth, boundless) proposed by Presocratic thinkers.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "Force",
+        "description": "Natural principles such as Love or Strife that cause combination or separation of elements.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "DivineConcept",
+        "description": "Concepts relating to gods, divinity, or the divine as discussed by Presocratic philosophers.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      }
+    ],
+    "relations": [
+      {
+        "edge_type": "member_of",
+        "description": "The philosopher is a member of or associated with a philosophical school.",
+        "source_type": "Philosopher",
+        "target_type": "School",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "belongs_to",
+        "description": "The idea is part of the doctrine of a particular school.",
+        "source_type": "Idea",
+        "target_type": "School",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "proposes",
+        "description": "The philosopher proposes or puts forward an idea or principle.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "argues",
+        "description": "The philosopher argues in favor of or against an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "develops",
+        "description": "The philosopher develops, formulates, or expands an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "influences",
+        "description": "One philosopher has an intellectual influence on another philosopher.",
+        "source_type": "Philosopher",
+        "target_type": "Philosopher",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "critiques",
+        "description": "The philosopher critiques, rejects, or challenges an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "believes_in",
+        "description": "The philosopher expresses a belief concerning a divine or metaphysical concept.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "edge_type": "posits_element",
+        "description": "The philosopher proposes a fundamental element as the primary constituent of the cosmos.",
+        "source_type": "Philosopher",
+        "target_type": "Element",
+        "source_document": "Presocratics-IEP"
+      }
+    ]
+  },
+  "changes": {
+    "added": {
+      "entities": [
+        "MilesianSchool",
+        "EleaticSchool",
+        "PythagoreanSchool",
+        "AtomistSchool",
+        "SophistSchool",
+        "Element",
+        "Force",
+        "DivineConcept"
+      ],
+      "relations": [
+        "believes_in",
+        "posits_element"
+      ]
+    },
+    "modified": {
+      "entities": [],
+      "relations": []
+    },
+    "aliases_added": [],
+    "proposed_changes": []
+  }
+}

@@ -1,0 +1,5 @@
+name,description,parent,aliases
+Person,A human individual.,,
+Philosopher,A person recognized as a philosopher or philosophical thinker.,Person,
+School,An organized group or tradition of philosophers sharing common doctrines or methods.,,
+Idea,"A philosophical concept, principle, theory, or proposed element.",,

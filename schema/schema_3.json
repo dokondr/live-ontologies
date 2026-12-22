@@ -1,0 +1,295 @@
+{
+  "schema": {
+    "name": "Presocratic-Philosophy-SEP",
+    "updated": [
+      "Presocratics-In-Brief",
+      "Presocratics-IEP",
+      "Presocratic-Philosophy-SEP"
+    ],
+    "entities": [
+      {
+        "name": "Person",
+        "description": "A human individual.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "Philosopher",
+        "description": "A person recognized as a philosopher or philosophical thinker.",
+        "parent": "Person",
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "School",
+        "description": "An organized group or tradition of philosophers sharing common doctrines or methods.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "Idea",
+        "description": "A philosophical concept, principle, theory, or proposed element.",
+        "parent": null,
+        "aliases": [],
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "name": "MilesianSchool",
+        "description": "The early Presocratic group consisting of Thales, Anaximander, and Anaximenes, focused on naturalistic explanations of the cosmos.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "EleaticSchool",
+        "description": "The Presocratic tradition founded by Parmenides and continued by Zeno and Melissus, emphasizing monism and the nature of being.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "PythagoreanSchool",
+        "description": "The tradition associated with Pythagoras and his followers, emphasizing number, harmony, and the transmigration of souls.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "AtomistSchool",
+        "description": "The Presocratic school of Democritus (and Leucippus) that posits indivisible atoms moving in a void.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "SophistSchool",
+        "description": "The group of itinerant teachers and rhetoricians such as Protagoras, Gorgias, and Antiphon, known for argumentative relativism.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "Element",
+        "description": "Fundamental material constituents (e.g., water, air, fire, earth, boundless) proposed by Presocratic thinkers.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "Force",
+        "description": "Natural principles such as Love or Strife that cause combination or separation of elements.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "DivineConcept",
+        "description": "Concepts relating to gods, divinity, or the divine as discussed by Presocratic philosophers.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "name": "Principle",
+        "description": "A fundamental underlying principle (archē) posited by Presocratic thinkers to explain the nature of the cosmos.",
+        "parent": "Idea",
+        "aliases": [
+          "archē"
+        ],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "Indefinite",
+        "description": "The notion of an indefinite, boundless substratum (apeiron) offered by Anaximander as the primary source of all things.",
+        "parent": "Principle",
+        "aliases": [
+          "apeiron"
+        ],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "Mind",
+        "description": "The intelligent, ordering principle (Nous) that initiates motion in the universe, as described by Anaxagoras and later thinkers.",
+        "parent": "Idea",
+        "aliases": [
+          "Nous"
+        ],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "Logos",
+        "description": "A rational, law‑like principle governing the cosmos, frequently invoked by Heraclitus and Parmenides.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "Soul",
+        "description": "The animating principle (psyche) responsible for life, movement, and intellect in living beings.",
+        "parent": "Idea",
+        "aliases": [
+          "psyche"
+        ],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "Void",
+        "description": "The empty space that separates atoms, considered a real entity by the atomists.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "Atom",
+        "description": "Indivisible solid units of matter posited by Democritus and Leucippus as the ultimate building blocks of reality.",
+        "parent": "Idea",
+        "aliases": [],
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "name": "PluralistSchool",
+        "description": "A school represented by Anaxagoras and Empedocles that emphasizes a plurality of substances and forces in explaining the cosmos.",
+        "parent": "School",
+        "aliases": [],
+        "source_document": "Presocratic-Philosophy-SEP"
+      }
+    ],
+    "relations": [
+      {
+        "edge_type": "member_of",
+        "description": "The philosopher is a member of or associated with a philosophical school.",
+        "source_type": "Philosopher",
+        "target_type": "School",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "belongs_to",
+        "description": "The idea is part of the doctrine of a particular school.",
+        "source_type": "Idea",
+        "target_type": "School",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "proposes",
+        "description": "The philosopher proposes or puts forward an idea or principle.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "args",
+        "description": "The philosopher argues in favor of or against an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "edge_type": "develops",
+        "description": "The philosopher develops, formulates, or expands an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "influences",
+        "description": "One philosopher has an intellectual influence on another philosopher.",
+        "source_type": "Philosopher",
+        "target_type": "Philosopher",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "critiques",
+        "description": "The philosopher critiques, rejects, or challenges an idea.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-In-Brief"
+      },
+      {
+        "edge_type": "believes_in",
+        "description": "The philosopher expresses a belief concerning a divine or metaphysical concept.",
+        "source_type": "Philosopher",
+        "target_type": "Idea",
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "edge_type": "posits_element",
+        "description": "The philosopher proposes a fundamental element as the primary constituent of the cosmos.",
+        "source_type": "Philosopher",
+        "target_type": "Element",
+        "source_document": "Presocratics-IEP"
+      },
+      {
+        "edge_type": "posits_principle",
+        "description": "The philosopher asserts a fundamental principle (archē) as the primary explanatory basis of reality.",
+        "source_type": "Philosopher",
+        "target_type": "Principle",
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "edge_type": "posits_mind",
+        "description": "The philosopher attributes the ordering activity of the cosmos to a divine Mind (Nous).",
+        "source_type": "Philosopher",
+        "target_type": "Mind",
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "edge_type": "posits_logos",
+        "description": "The philosopher invokes a rational, law‑like principle (Logos) governing the cosmos.",
+        "source_type": "Philosopher",
+        "target_type": "Logos",
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "edge_type": "posits_soul",
+        "description": "The philosopher proposes a soul (psyche) as the animating principle of living beings.",
+        "source_type": "Philosopher",
+        "target_type": "Soul",
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "edge_type": "posits_void",
+        "description": "The philosopher asserts the existence of a void (empty space) as a real constituent of the universe.",
+        "source_type": "Philosopher",
+        "target_type": "Void",
+        "source_document": "Presocratic-Philosophy-SEP"
+      },
+      {
+        "edge_type": "posits_atom",
+        "description": "The philosopher proposes atoms as indivisible units of matter.",
+        "source_type": "Philosopher",
+        "target_type": "Atom",
+        "source_document": "Presocratic-Philosophy-SEP"
+      }
+    ]
+  },
+  "changes": {
+    "added": {
+      "entities": [
+        "Principle",
+        "Indefinite",
+        "Mind",
+        "Logos",
+        "Soul",
+        "Void",
+        "Atom",
+        "PluralistSchool"
+      ],
+      "relations": [
+        "posits_principle",
+        "posits_mind",
+        "posits_logos",
+        "posits_soul",
+        "posits_void",
+        "posits_atom"
+      ]
+    },
+    "modified": {
+      "entities": [],
+      "relations": []
+    },
+    "aliases_added": [],
+    "proposed_changes": []
+  }
+}

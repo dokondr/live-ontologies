@@ -1,0 +1,3551 @@
+{
+  "ontology": {
+    "nodes": [
+      {
+        "canonical_id": "philosopher:thales",
+        "type": "Philosopher",
+        "name": "Thales",
+        "description": "Early Milesian philosopher who identified water as the primary element of the cosmos.",
+        "descriptions": [
+          {
+            "text": "Early Milesian philosopher who proposed water as the arche (origin) of the world.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Early Milesian philosopher who proposed water as the primary element of the cosmos.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Thales is cited as a 6th‑century BCE Milesian who introduced water as the arche.",
+        "evidence": [
+          {
+            "text": "Pre-Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Thales"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:anaximander",
+        "type": "Philosopher",
+        "name": "Anaximander",
+        "description": "Milesian thinker who posited the boundless (apeiron) as the fundamental principle of all things.",
+        "descriptions": [
+          {
+            "text": "Milesian philosopher who proposed the apeiron (the unlimited) as the arche of the world.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Milesian thinker who posited the boundless (apeiron) as the fundamental principle of all things.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Anaximander is noted for introducing the concept of the apeiron as the unlimited source of the cosmos.",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to, respectively, water, apeiron (the unlimited), and air.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "They all attributed the arche … to, respectively, water, apeiron (the unlimited), and air.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Anaximander"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:anaximenes",
+        "type": "Philosopher",
+        "name": "Anaximenes",
+        "description": "Milesian philosopher who identified air as the primary substance of the world.",
+        "descriptions": [
+          {
+            "text": "Milesian philosopher who proposed air as the arche of the world.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Milesian philosopher who identified air as the primary substance of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Anaximenes is recorded as the Milesian who argued for air as the arche.",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to, respectively, water, apeiron (the unlimited), and air.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "They all attributed the arche … to, respectively, water, apeiron (the unlimited), and air.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Anaximenes"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:xenophanes",
+        "type": "Philosopher",
+        "name": "Xenophanes",
+        "description": "Ionian poet‑philosopher who criticized the anthropomorphic representation of the gods.",
+        "descriptions": [
+          {
+            "text": "Ionian philosopher known for criticizing the anthropomorphic depiction of the gods.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Ionian poet‑philosopher who criticized the anthropomorphic representation of the gods.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Xenophanes is noted for his critique of anthropomorphic gods.",
+        "evidence": [
+          {
+            "text": "Xenophanes is known for his critique of the anthropomorphism of gods.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Xenophanes"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:heraclitus",
+        "type": "Philosopher",
+        "name": "Heraclitus",
+        "description": "Pre‑Socratic thinker who claimed fire to be the arche of the world and emphasized perpetual change.",
+        "descriptions": [
+          {
+            "text": "Ionian philosopher who claimed fire is the arche of the world and emphasized perpetual change (panta rhei).",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pre‑Socratic thinker who claimed fire to be the arche of the world and emphasized perpetual change.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Heraclitus is known for asserting fire as the arche and for his doctrine of constant flux.",
+        "evidence": [
+          {
+            "text": "Heraclitus ... is known for ... attributing fire to be the arche of the world.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Heraclitus … is known for … attributing fire to be the arche of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Heraclitus"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:pythagoras",
+        "type": "Philosopher",
+        "name": "Pythagoras",
+        "description": "Founder of the Pythagorean school, emphasizing numbers as the underlying principle of reality.",
+        "descriptions": [
+          {
+            "text": "Founder of the Pythagorean school, advocated that the universe is made up of numbers.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Founder of the Pythagorean school, emphasizing numbers as the underlying principle of reality.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Pythagoras is noted for founding a school that held numbers as fundamental.",
+        "evidence": [
+          {
+            "text": "Pythagoras ... created a cult-like following that advocated that the universe was made up of numbers.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pythagoras … established his school and acquired political influence.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Pythagoras"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:parmenides",
+        "type": "Philosopher",
+        "name": "Parmenides",
+        "description": "Founder of the Eleatic school, arguing that only being is, and change is illusory.",
+        "descriptions": [
+          {
+            "text": "Eleatic philosopher who argued that only one thing exists and nothing can change.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Founder of the Eleatic school, arguing that only being is, and change is illusory.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Parmenides is recorded as the Eleatic founder who defended monism and the unchanging nature of being.",
+        "evidence": [
+          {
+            "text": "Parmenides claimed that only one thing exists and nothing can change.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Parmenides"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:zeno",
+        "type": "Philosopher",
+        "name": "Zeno",
+        "description": "Eleatic philosopher famous for paradoxes defending Parmenides’ monism.",
+        "descriptions": [
+          {
+            "text": "Eleatic philosopher, defender of Parmenides' monism.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Eleatic philosopher famous for paradoxes defending Parmenides’ monism.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Zeno of Elea"
+        ],
+        "evidence_summary": "Zeno is noted for his paradoxical defenses of Eleatic monism.",
+        "evidence": [
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Zeno of Elea"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "Zeno"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:melissus",
+        "type": "Philosopher",
+        "name": "Melissus",
+        "description": "Eleatic thinker who defended Parmenides’ view that reality is unchanging and indivisible.",
+        "descriptions": [
+          {
+            "text": "Eleatic philosopher, defender of Parmenides' monism.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Eleatic thinker who defended Parmenides’ view that reality is unchanging and indivisible.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Melissus is recorded as a member of the Eleatic tradition.",
+        "evidence": [
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Melissus"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:anaxagoras",
+        "type": "Philosopher",
+        "name": "Anaxagoras",
+        "description": "Pluralist philosopher who introduced Nous (mind) as a cosmic ordering principle.",
+        "descriptions": [
+          {
+            "text": "Pre-Socratic philosopher who influenced Socrates and developed a theory that everything contains a share of everything, introducing Nous.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pluralist philosopher who introduced Nous (mind) as a cosmic ordering principle.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Anaxagoras is noted for his influence on Socrates and for positing the Mind (Nous) as the ordering principle of the cosmos.",
+        "evidence": [
+          {
+            "text": "Anaxagoras was a major influence on Socrates.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Anaxagoras"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:empedocles",
+        "type": "Philosopher",
+        "name": "Empedocles",
+        "description": "Pluralist thinker who described four elemental roots plus Love and Strife as forces.",
+        "descriptions": [
+          {
+            "text": "Pre-Socratic philosopher who posited four elemental roots plus the forces of Love and Strife.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pluralist thinker who described four elemental roots plus Love and Strife as forces.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Empedocles is recorded as the proponent of the four‑root theory with Love and Strife.",
+        "evidence": [
+          {
+            "text": "Empedocles ... added two more components, the immaterial forces of Love and Strife.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Empedocles"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:leucippus",
+        "type": "Philosopher",
+        "name": "Leucippus",
+        "description": "Early atomist who asserted that void and indivisible atoms constitute reality.",
+        "descriptions": [
+          {
+            "text": "Early atomist who argued that reality consists of indivisible atoms moving through void.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Early atomist who asserted that void and indivisible atoms constitute reality.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Leucippus is cited as a founder of atomism, claiming that atoms and void form reality.",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Leucippus"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:democritus",
+        "type": "Philosopher",
+        "name": "Democritus",
+        "description": "Atomist philosopher who elaborated the theory of indivisible atoms moving in the void.",
+        "descriptions": [
+          {
+            "text": "Early atomist who argued that reality consists of indivisible atoms moving through void.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Atomist philosopher who elaborated the theory of indivisible atoms moving in the void.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Democritus is recorded as a major exponent of atomism and the existence of void.",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears in both the Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": [
+              "Initial",
+              "Consolidated"
+            ],
+            "original_name": "Democritus"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:socrates",
+        "type": "Philosopher",
+        "name": "Socrates",
+        "description": "Classical Greek philosopher who was influenced by Anaxagoras.",
+        "descriptions": [
+          {
+            "text": "Classical Greek philosopher who was influenced by Anaxagoras.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Socrates is recorded as being influenced by Anaxagoras.",
+        "evidence": [
+          {
+            "text": "Anaxagoras was a major influence on Socrates.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Socrates"
+          }
+        ]
+      },
+      {
+        "canonical_id": "milesianschool:milesianschool",
+        "type": "MilesianSchool",
+        "name": "MilesianSchool",
+        "description": "Early Presocratic group of Thales, Anaximander and Anaximenes focused on naturalistic explanations of the cosmos.",
+        "descriptions": [
+          {
+            "text": "Early Greek philosophical school consisting of Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The early Presocratic group consisting of Thales, Anaximander and Anaximenes, focused on naturalistic explanations of the cosmos.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Milesian school"
+        ],
+        "evidence_summary": "All three Milesian philosophers are recorded as members of this school.",
+        "evidence": [
+          {
+            "text": "Pre-Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief",
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "School entity merged from Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Milesian school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "MilesianSchool"
+          }
+        ]
+      },
+      {
+        "canonical_id": "eleaticschool:eleaticschool",
+        "type": "EleaticSchool",
+        "name": "EleaticSchool",
+        "description": "Presocratic tradition founded by Parmenides and continued by Zeno and Melissus, emphasizing monism and the nature of being.",
+        "descriptions": [
+          {
+            "text": "Philosophical school founded by Parmenides, with members Zeno of Elea and Melissus.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The Presocratic tradition founded by Parmenides and continued by Zeno and Melissus, emphasizing monism and the nature of being.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Eleatic school"
+        ],
+        "evidence_summary": "Parmenides, Zeno, and Melissus are noted as core members of this tradition.",
+        "evidence": [
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief",
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "School entity merged from Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Eleatic school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "EleaticSchool"
+          }
+        ]
+      },
+      {
+        "canonical_id": "pythagoreanschool:pythagoreanschool",
+        "type": "PythagoreanSchool",
+        "name": "PythagoreanSchool",
+        "description": "Tradition associated with Pythagoras and his followers, emphasizing number, harmony and the transmigration of souls.",
+        "descriptions": [
+          {
+            "text": "Philosophical tradition founded by Pythagoras, emphasizing numbers as the principle of the cosmos.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The tradition associated with Pythagoras and his followers, emphasizing number, harmony and the transmigration of souls.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Pythagorean school"
+        ],
+        "evidence_summary": "Pythagoras is recorded as the founder of this school.",
+        "evidence": [
+          {
+            "text": "Pythagoras ... established his school and acquired political influence.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pythagoras … established his school and acquired political influence.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief",
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "School entity merged from Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Pythagorean school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "PythagoreanSchool"
+          }
+        ]
+      },
+      {
+        "canonical_id": "sophistschool:sophistschool",
+        "type": "SophistSchool",
+        "name": "SophistSchool",
+        "description": "Group of itinerant teachers and rhetoricians known for argumentative relativism.",
+        "descriptions": [
+          {
+            "text": "Movement of teachers and thinkers who advanced philosophical relativism before Socrates.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The group of itinerant teachers and rhetoricians such as Protagoras, Gorgias, and Antiphon, known for argumentative relativism.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Sophist school"
+        ],
+        "evidence_summary": "Protagoras, Gorgias and Antiphon are identified as central Sophist figures.",
+        "evidence": [
+          {
+            "text": "The Sophists advanced philosophical relativism.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief",
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "School entity merged from Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Sophist school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "SophistSchool"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:water_as_arche",
+        "type": "Idea",
+        "name": "Water as arche",
+        "description": "The principle that water is the fundamental substance underlying the world.",
+        "descriptions": [
+          {
+            "text": "The principle that water is the fundamental substance underlying the world.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Thales and the Milesian tradition attribute water as the arche.",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... water.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Water as arche"
+          }
+        ]
+      },
+      {
+        "canonical_id": "principle:indefinite",
+        "type": "Principle",
+        "name": "Indefinite",
+        "description": "The boundless substratum (apeiron) offered by Anaximander as the primary source of all things.",
+        "descriptions": [
+          {
+            "text": "The principle that the unlimited (apeiron) is the fundamental origin of all things.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The boundless substratum (apeiron) offered by Anaximander as the primary source of all things.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Apeiron as arche",
+          "apeiron"
+        ],
+        "evidence_summary": "Anaximander introduced the indefinite (apeiron) as the arche.",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... apeiron (the unlimited).",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Anaximander … attributed the arche … to apeiron (the unlimited).",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP",
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Principle entity merged from Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Apeiron as arche"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "Indefinite"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:air_as_arche",
+        "type": "Idea",
+        "name": "Air as arche",
+        "description": "The principle that air is the fundamental substance underlying the world.",
+        "descriptions": [
+          {
+            "text": "The principle that air is the fundamental substance underlying the world.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Anaximenes and the Milesian tradition attribute air as the arche.",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... air.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Air as arche"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:fire_as_arche",
+        "type": "Idea",
+        "name": "Fire as arche",
+        "description": "The principle that fire is the fundamental substance underlying the world.",
+        "descriptions": [
+          {
+            "text": "The principle that fire is the fundamental substance underlying the world.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Heraclitus and the Milesian tradition attribute fire as the arche.",
+        "evidence": [
+          {
+            "text": "Heraclitus ... is known for ... attributing fire to be the arche of the world.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Fire as arche"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:numbers_as_fundamental",
+        "type": "Idea",
+        "name": "Numbers as fundamental",
+        "description": "The doctrine that numbers constitute the basic reality of the universe.",
+        "descriptions": [
+          {
+            "text": "The doctrine that numbers constitute the basic reality of the universe.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Pythagoras advocated a numerically based cosmos.",
+        "evidence": [
+          {
+            "text": "Pythagoras ... advocated that the universe was made up of numbers.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Numbers as fundamental"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:being_one_unchanging",
+        "type": "Idea",
+        "name": "Being is one and unchanging",
+        "description": "The doctrine that only one thing exists and nothing can change.",
+        "descriptions": [
+          {
+            "text": "The doctrine that only one thing exists and nothing can change.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Parmenides expressed a monistic, immutable view of reality.",
+        "evidence": [
+          {
+            "text": "Parmenides claimed that only one thing exists and nothing can change.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Being is one and unchanging"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:anthropomorphic_gods",
+        "type": "DivineConcept",
+        "name": "AnthropomorphicGods",
+        "description": "The notion that gods are represented in human form, a view critiqued by Xenophanes.",
+        "descriptions": [
+          {
+            "text": "The view that gods are depicted in human form, which Xenophanes criticized.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "The notion that gods are represented in human form, a view critiqued by Xenophanes.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Anthropomorphic gods"
+        ],
+        "evidence_summary": "Xenophanes is recorded as criticizing anthropomorphic depictions of deities.",
+        "evidence": [
+          {
+            "text": "Xenophanes is known for his critique of the anthropomorphism of gods.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief",
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "Divine concept merged from Initial and Consolidated ontologies.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Anthropomorphic gods"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_name": "AnthropomorphicGods"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:philosophical_relativism",
+        "type": "Idea",
+        "name": "Philosophical relativism",
+        "description": "The position that truth and moral values are relative to individuals or cultures.",
+        "descriptions": [
+          {
+            "text": "The position that truth and moral values are relative to individuals or cultures.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "The Sophist tradition is associated with relativist doctrines.",
+        "evidence": [
+          {
+            "text": "The Sophists advanced philosophical relativism.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Philosophical relativism"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:atomism",
+        "type": "Idea",
+        "name": "Atomism",
+        "description": "The theory that reality consists of indivisible atoms moving through void.",
+        "descriptions": [
+          {
+            "text": "The theory that reality consists of indivisible atoms moving through void.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Leucippus and Democritus are recorded as proposers of atomism.",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Atomism"
+          }
+        ]
+      },
+      {
+        "canonical_id": "idea:four_roots_love_strife",
+        "type": "Idea",
+        "name": "Four roots and Love and Strife",
+        "description": "The theory that four elemental roots (fire, air, earth, water) combine, driven by opposing forces Love and Strife.",
+        "descriptions": [
+          {
+            "text": "The theory that four elemental roots (fire, air, earth, water) combine, driven by opposing forces Love and Strife.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Empedocles introduced the four‑root plus Love/Strife model.",
+        "evidence": [
+          {
+            "text": "Empedocles ... added two more components, the immaterial forces of Love and Strife.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Idea entity appears only in the Initial ontology.",
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_name": "Four roots and Love and Strife"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:protagoras",
+        "type": "Philosopher",
+        "name": "Protagoras",
+        "description": "Prominent Sophist known for relativistic doctrines such as “Man is the measure of all things.”",
+        "descriptions": [
+          {
+            "text": "Prominent Sophist known for relativistic doctrines such as “Man is the measure of all things.”",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Protagoras is listed among the leading Sophist thinkers.",
+        "evidence": [
+          {
+            "text": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Protagoras"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:gorgias",
+        "type": "Philosopher",
+        "name": "Gorgias",
+        "description": "Sophist who argued that non‑existence is impossible and that statements about it are meaningless.",
+        "descriptions": [
+          {
+            "text": "Sophist who argued that non‑existence is impossible and that statements about it are meaningless.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Gorgias is noted as a key Sophist figure.",
+        "evidence": [
+          {
+            "text": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Gorgias"
+          }
+        ]
+      },
+      {
+        "canonical_id": "philosopher:antiphon",
+        "type": "Philosopher",
+        "name": "Antiphon",
+        "description": "Sophist who advocated natural law over civic law.",
+        "descriptions": [
+          {
+            "text": "Sophist who advocated natural law over civic law.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Antiphon is listed among Sophist thinkers championing natural law.",
+        "evidence": [
+          {
+            "text": "Antiphon placed natural law against the law of the city.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance_summary": "Entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Antiphon"
+          }
+        ]
+      },
+      {
+        "canonical_id": "pluralistschool:pluralistschool",
+        "type": "PluralistSchool",
+        "name": "PluralistSchool",
+        "description": "School represented by Anaxagoras and Empedocles that emphasizes a plurality of substances and forces in explaining the cosmos.",
+        "descriptions": [
+          {
+            "text": "A school represented by Anaxagoras and Empedocles that emphasizes a plurality of substances and forces in explaining the cosmos.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Anaxagoras and Empedocles are the principal proponents of this pluralist tradition.",
+        "evidence": [
+          {
+            "text": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance_summary": "School entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "PluralistSchool"
+          }
+        ]
+      },
+      {
+        "canonical_id": "atomistschool:atomistschool",
+        "type": "AtomistSchool",
+        "name": "AtomistSchool",
+        "description": "Presocratic school of Democritus and Leucippus that posits indivisible atoms moving in a void.",
+        "descriptions": [
+          {
+            "text": "The Presocratic school of Democritus (and Leucippus) that posits indivisible atoms moving in a void.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Leucippus and Democritus are recorded as the founders of this atomist tradition.",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "School entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "AtomistSchool"
+          }
+        ]
+      },
+      {
+        "canonical_id": "element:water",
+        "type": "Element",
+        "name": "Water",
+        "description": "Fundamental element proposed by Thales as the arche of the world.",
+        "descriptions": [
+          {
+            "text": "Fundamental element proposed by Thales as the arche of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Thales identified water as the primary element.",
+        "evidence": [
+          {
+            "text": "Thales … attributed … water as the arche.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "Element entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Water"
+          }
+        ]
+      },
+      {
+        "canonical_id": "element:air",
+        "type": "Element",
+        "name": "Air",
+        "description": "Fundamental element proposed by Anaximenes as the arche of the world.",
+        "descriptions": [
+          {
+            "text": "Fundamental element proposed by Anaximenes as the arche of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Anaximenes identified air as the primary element.",
+        "evidence": [
+          {
+            "text": "Anaximenes … attributed … air as the arche.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "Element entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Air"
+          }
+        ]
+      },
+      {
+        "canonical_id": "element:fire",
+        "type": "Element",
+        "name": "Fire",
+        "description": "Fundamental element attributed by Heraclitus as the arche of the world.",
+        "descriptions": [
+          {
+            "text": "Fundamental element attributed by Heraclitus as the arche of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Heraclitus identified fire as the primary element.",
+        "evidence": [
+          {
+            "text": "Heraclitus … attributing fire to be the arche of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance_summary": "Element entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Fire"
+          }
+        ]
+      },
+      {
+        "canonical_id": "mind:mind",
+        "type": "Mind",
+        "name": "Mind",
+        "description": "The intelligent, ordering principle (Nous) that initiates motion in the cosmos, as described by Anaxagoras.",
+        "descriptions": [
+          {
+            "text": "The intelligent, ordering principle (Nous) that initiates motion in the cosmos, as described by Anaxagoras.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [
+          "Nous"
+        ],
+        "evidence_summary": "Anaxagoras posited Nous as a cosmic mind.",
+        "evidence": [
+          {
+            "text": "Anaxagoras … one of the elements was nous, i.e., mind, which is present in living things and causes motion.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance_summary": "Mind entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Mind"
+          }
+        ]
+      },
+      {
+        "canonical_id": "logos:logos",
+        "type": "Logos",
+        "name": "Logos",
+        "description": "A rational, law‑like principle governing the cosmos, invoked by Heraclitus and Parmenides.",
+        "descriptions": [
+          {
+            "text": "A rational, law‑like principle governing the cosmos, invoked by Heraclitus and Parmenides.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Heraclitus and Parmenides refer to Logos as a governing principle.",
+        "evidence": [
+          {
+            "text": "A fundamental idea in Heraclitus is logos … Heraclitus might have used a different meaning of the word with each usage in his book.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance_summary": "Logos entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Logos"
+          }
+        ]
+      },
+      {
+        "canonical_id": "void:void",
+        "type": "Void",
+        "name": "Void",
+        "description": "The empty space asserted by the atomists as a real constituent of the universe.",
+        "descriptions": [
+          {
+            "text": "The empty space asserted by the atomists as a real constituent of the universe.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Leucippus and Democritus argued for the existence of void.",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus … that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance_summary": "Void entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Void"
+          }
+        ]
+      },
+      {
+        "canonical_id": "atom:atom",
+        "type": "Atom",
+        "name": "Atom",
+        "description": "Indivisible solid units of matter posited by the atomists as the ultimate building blocks of reality.",
+        "descriptions": [
+          {
+            "text": "Indivisible solid units of matter posited by the atomists as the ultimate building blocks of reality.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "aliases": [],
+        "evidence_summary": "Atomists claim atoms are the fundamental, indivisible constituents of matter.",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus … that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance_summary": "Atom entity appears only in the Consolidated ontology.",
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_name": "Atom"
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Thales",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "Pre-Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Thales",
+            "target_name": "Milesian school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Thales",
+            "target_name": "MilesianSchool"
+          }
+        ],
+        "evidence_summary": "Thales is listed as a member of the Milesian school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Anaximander",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "Pre-Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Anaximander",
+            "target_name": "Milesian school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Anaximander",
+            "target_name": "MilesianSchool"
+          }
+        ],
+        "evidence_summary": "Anaximander is listed as a member of the Milesian school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Anaximenes",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "Pre-Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Anaximenes",
+            "target_name": "Milesian school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Anaximenes",
+            "target_name": "MilesianSchool"
+          }
+        ],
+        "evidence_summary": "Anaximenes is listed as a member of the Milesian school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Parmenides",
+        "target_type": "EleaticSchool",
+        "target_name": "EleaticSchool",
+        "evidence": [
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Parmenides",
+            "target_name": "Eleatic school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Parmenides",
+            "target_name": "EleaticSchool"
+          }
+        ],
+        "evidence_summary": "Parmenides is listed as a member of the Eleatic school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Zeno",
+        "target_type": "EleaticSchool",
+        "target_name": "EleaticSchool",
+        "evidence": [
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Zeno of Elea",
+            "target_name": "Eleatic school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Zeno",
+            "target_name": "EleaticSchool"
+          }
+        ],
+        "evidence_summary": "Zeno is listed as a member of the Eleatic school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Melissus",
+        "target_type": "EleaticSchool",
+        "target_name": "EleaticSchool",
+        "evidence": [
+          {
+            "text": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Melissus",
+            "target_name": "Eleatic school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Melissus",
+            "target_name": "EleaticSchool"
+          }
+        ],
+        "evidence_summary": "Melissus is listed as a member of the Eleatic school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Pythagoras",
+        "target_type": "PythagoreanSchool",
+        "target_name": "PythagoreanSchool",
+        "evidence": [
+          {
+            "text": "Pythagoras ... established his school and acquired political influence.",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Pythagoras … established his school and acquired political influence.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "member_of",
+            "source_name": "Pythagoras",
+            "target_name": "Pythagorean school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Pythagoras",
+            "target_name": "PythagoreanSchool"
+          }
+        ],
+        "evidence_summary": "Pythagoras is listed as a member of the Pythagorean school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Idea",
+        "source_name": "Water as arche",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... water.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "belongs_to",
+            "source_name": "Water as arche",
+            "target_name": "Milesian school"
+          }
+        ],
+        "evidence_summary": "The water‑as‑arche idea belongs to the Milesian school.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Principle",
+        "source_name": "Indefinite",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... apeiron (the unlimited).",
+            "source_ontology": "Initial"
+          },
+          {
+            "text": "Anaximander … apeiron (the unlimited) as the primary principle.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "belongs_to",
+            "source_name": "Apeiron as arche",
+            "target_name": "Milesian school"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "belongs_to",
+            "source_name": "Indefinite",
+            "target_name": "MilesianSchool"
+          }
+        ]
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Idea",
+        "source_name": "Air as arche",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... air.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "belongs_to",
+            "source_name": "Air as arche",
+            "target_name": "Milesian school"
+          }
+        ],
+        "evidence_summary": "The air‑as‑arche idea belongs to the Milesian school.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Idea",
+        "source_name": "Numbers as fundamental",
+        "target_type": "PythagoreanSchool",
+        "target_name": "PythagoreanSchool",
+        "evidence": [
+          {
+            "text": "Pythagoras ... advocated that the universe was made up of numbers.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "belongs_to",
+            "source_name": "Numbers as fundamental",
+            "target_name": "Pythagorean school"
+          }
+        ],
+        "evidence_summary": "The numbers‑as‑fundamental idea belongs to the Pythagorean school.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Idea",
+        "source_name": "Philosophical relativism",
+        "target_type": "SophistSchool",
+        "target_name": "SophistSchool",
+        "evidence": [
+          {
+            "text": "The Sophists advanced philosophical relativism.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "belongs_to",
+            "source_name": "Philosophical relativism",
+            "target_name": "Sophist school"
+          }
+        ],
+        "evidence_summary": "The philosophical‑relativism idea belongs to the Sophist school.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Thales",
+        "target_type": "Idea",
+        "target_name": "Water as arche",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... water.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Thales",
+            "target_name": "Water as arche"
+          }
+        ],
+        "evidence_summary": "Thales proposes water as the arche.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Anaximander",
+        "target_type": "Principle",
+        "target_name": "Indefinite",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... apeiron (the unlimited).",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Anaximander",
+            "target_name": "Apeiron as arche"
+          }
+        ]
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Anaximenes",
+        "target_type": "Idea",
+        "target_name": "Air as arche",
+        "evidence": [
+          {
+            "text": "They all attributed the arche ... to ... air.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Anaximenes",
+            "target_name": "Air as arche"
+          }
+        ],
+        "evidence_summary": "Anaximenes proposes air as the arche.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Heraclitus",
+        "target_type": "Idea",
+        "target_name": "Fire as arche",
+        "evidence": [
+          {
+            "text": "Heraclitus ... is known for ... attributing fire to be the arche of the world.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Heraclitus",
+            "target_name": "Fire as arche"
+          }
+        ],
+        "evidence_summary": "Heraclitus proposes fire as the arche.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Pythagoras",
+        "target_type": "Idea",
+        "target_name": "Numbers as fundamental",
+        "evidence": [
+          {
+            "text": "Pythagoras ... advocated that the universe was made up of numbers.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Pythagoras",
+            "target_name": "Numbers as fundamental"
+          }
+        ],
+        "evidence_summary": "Pythagoras proposes numbers as fundamental.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Parmenides",
+        "target_type": "Idea",
+        "target_name": "Being is one and unchanging",
+        "evidence": [
+          {
+            "text": "Parmenides claimed that only one thing exists and nothing can change.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Parmenides",
+            "target_name": "Being is one and unchanging"
+          }
+        ],
+        "evidence_summary": "Parmenides proposes the doctrine of unchanging being.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Empedocles",
+        "target_type": "Idea",
+        "target_name": "Four roots and Love and Strife",
+        "evidence": [
+          {
+            "text": "Empedocles ... added two more components, the immaterial forces of Love and Strife.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Empedocles",
+            "target_name": "Four roots and Love and Strife"
+          }
+        ],
+        "evidence_summary": "Empedocles proposes the four‑root theory with Love and Strife.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Leucippus",
+        "target_type": "Idea",
+        "target_name": "Atomism",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Leucippus",
+            "target_name": "Atomism"
+          }
+        ],
+        "evidence_summary": "Leucippus proposes atomism.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "proposes",
+        "source_type": "Philosopher",
+        "source_name": "Democritus",
+        "target_type": "Idea",
+        "target_name": "Atomism",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "proposes",
+            "source_name": "Democritus",
+            "target_name": "Atomism"
+          }
+        ],
+        "evidence_summary": "Democritus proposes atomism.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "critiques",
+        "source_type": "Philosopher",
+        "source_name": "Xenophanes",
+        "target_type": "DivineConcept",
+        "target_name": "AnthropomorphicGods",
+        "evidence": [
+          {
+            "text": "Xenophanes is known for his critique of the anthropomorphism of gods.",
+            "source_ontology": [
+              "Initial",
+              "Consolidated"
+            ]
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "critiques",
+            "source_name": "Xenophanes",
+            "target_name": "Anthropomorphic gods"
+          },
+          {
+            "ontology": "Consolidated",
+            "original_relation": "critiques",
+            "source_name": "Xenophanes",
+            "target_name": "AnthropomorphicGods"
+          }
+        ]
+      },
+      {
+        "type": "influences",
+        "source_type": "Philosopher",
+        "source_name": "Anaxagoras",
+        "target_type": "Philosopher",
+        "target_name": "Socrates",
+        "evidence": [
+          {
+            "text": "Anaxagoras was a major influence on Socrates.",
+            "source_ontology": "Initial"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Initial",
+            "original_relation": "influences",
+            "source_name": "Anaxagoras",
+            "target_name": "Socrates"
+          }
+        ],
+        "evidence_summary": "Anaxagoras influenced Socrates.",
+        "provenance_summary": "Relation from Initial ontology."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Anaxagoras",
+        "target_type": "PluralistSchool",
+        "target_name": "PluralistSchool",
+        "evidence": [
+          {
+            "text": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Anaxagoras",
+            "target_name": "PluralistSchool"
+          }
+        ],
+        "evidence_summary": "Anaxagoras is listed as a member of the Pluralist school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Empedocles",
+        "target_type": "PluralistSchool",
+        "target_name": "PluralistSchool",
+        "evidence": [
+          {
+            "text": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Empedocles",
+            "target_name": "PluralistSchool"
+          }
+        ],
+        "evidence_summary": "Empedocles is listed as a member of the Pluralist school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Leucippus",
+        "target_type": "AtomistSchool",
+        "target_name": "AtomistSchool",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Leucippus",
+            "target_name": "AtomistSchool"
+          }
+        ],
+        "evidence_summary": "Leucippus is listed as a member of the Atomist school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Democritus",
+        "target_type": "AtomistSchool",
+        "target_name": "AtomistSchool",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Democritus",
+            "target_name": "AtomistSchool"
+          }
+        ],
+        "evidence_summary": "Democritus is listed as a member of the Atomist school.",
+        "provenance_summary": "Relation merged from both ontologies."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Protagoras",
+        "target_type": "SophistSchool",
+        "target_name": "SophistSchool",
+        "evidence": [
+          {
+            "text": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Protagoras",
+            "target_name": "SophistSchool"
+          }
+        ],
+        "evidence_summary": "Protagoras is listed as a member of the Sophist school.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Gorgias",
+        "target_type": "SophistSchool",
+        "target_name": "SophistSchool",
+        "evidence": [
+          {
+            "text": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Gorgias",
+            "target_name": "SophistSchool"
+          }
+        ],
+        "evidence_summary": "Gorgias is listed as a member of the Sophist school.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "member_of",
+        "source_type": "Philosopher",
+        "source_name": "Antiphon",
+        "target_type": "SophistSchool",
+        "target_name": "SophistSchool",
+        "evidence": [
+          {
+            "text": "Antiphon placed natural law against the law of the city.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "member_of",
+            "source_name": "Antiphon",
+            "target_name": "SophistSchool"
+          }
+        ],
+        "evidence_summary": "Antiphon is listed as a member of the Sophist school.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_element",
+        "source_type": "Philosopher",
+        "source_name": "Thales",
+        "target_type": "Element",
+        "target_name": "Water",
+        "evidence": [
+          {
+            "text": "Thales … attributed … water as the arche.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_element",
+            "source_name": "Thales",
+            "target_name": "Water"
+          }
+        ],
+        "evidence_summary": "Thales posits water as the arche element.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_element",
+        "source_type": "Philosopher",
+        "source_name": "Anaximenes",
+        "target_type": "Element",
+        "target_name": "Air",
+        "evidence": [
+          {
+            "text": "Anaximenes … attributed … air as the arche.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_element",
+            "source_name": "Anaximenes",
+            "target_name": "Air"
+          }
+        ],
+        "evidence_summary": "Anaximenes posits air as the arche element.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_element",
+        "source_type": "Philosopher",
+        "source_name": "Heraclitus",
+        "target_type": "Element",
+        "target_name": "Fire",
+        "evidence": [
+          {
+            "text": "Heraclitus … attributing fire to be the arche of the world.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-IEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_element",
+            "source_name": "Heraclitus",
+            "target_name": "Fire"
+          }
+        ],
+        "evidence_summary": "Heraclitus posits fire as the arche element.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_principle",
+        "source_type": "Philosopher",
+        "source_name": "Anaximander",
+        "target_type": "Principle",
+        "target_name": "Indefinite",
+        "evidence": [
+          {
+            "text": "Anaximander … attributed … apeiron (the unlimited).",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_principle",
+            "source_name": "Anaximander",
+            "target_name": "Indefinite"
+          }
+        ],
+        "evidence_summary": "Anaximander posits the indefinite (apeiron) as a principle.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_mind",
+        "source_type": "Philosopher",
+        "source_name": "Anaxagoras",
+        "target_type": "Mind",
+        "target_name": "Mind",
+        "evidence": [
+          {
+            "text": "Anaxagoras … one of the elements was nous, i.e., mind, which is present in living things and causes motion.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_mind",
+            "source_name": "Anaxagoras",
+            "target_name": "Mind"
+          }
+        ],
+        "evidence_summary": "Anaxagoras posits the mind (Nous) as an ordering principle.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_void",
+        "source_type": "Philosopher",
+        "source_name": "Leucippus",
+        "target_type": "Void",
+        "target_name": "Void",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus … that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_void",
+            "source_name": "Leucippus",
+            "target_name": "Void"
+          }
+        ],
+        "evidence_summary": "Leucippus posits the existence of void.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_void",
+        "source_type": "Philosopher",
+        "source_name": "Democritus",
+        "target_type": "Void",
+        "target_name": "Void",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus … that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_void",
+            "source_name": "Democritus",
+            "target_name": "Void"
+          }
+        ],
+        "evidence_summary": "Democritus posits the existence of void.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_atom",
+        "source_type": "Philosopher",
+        "source_name": "Leucippus",
+        "target_type": "Atom",
+        "target_name": "Atom",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus … that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_atom",
+            "source_name": "Leucippus",
+            "target_name": "Atom"
+          }
+        ],
+        "evidence_summary": "Leucippus posits atoms as indivisible units.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "posits_atom",
+        "source_type": "Philosopher",
+        "source_name": "Democritus",
+        "target_type": "Atom",
+        "target_name": "Atom",
+        "evidence": [
+          {
+            "text": "Leucippus and Democritus … that only void and matter exist.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratic-Philosophy-SEP"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "posits_atom",
+            "source_name": "Democritus",
+            "target_name": "Atom"
+          }
+        ],
+        "evidence_summary": "Democritus posits atoms as indivisible units.",
+        "provenance_summary": "Relation from Consolidated ontology."
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Element",
+        "source_name": "Water",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "Thales … attributed … water as the arche.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "belongs_to",
+            "source_name": "Water",
+            "target_name": "MilesianSchool"
+          }
+        ]
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Element",
+        "source_name": "Air",
+        "target_type": "MilesianSchool",
+        "target_name": "MilesianSchool",
+        "evidence": [
+          {
+            "text": "Anaximenes … attributed … air as the arche.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "belongs_to",
+            "source_name": "Air",
+            "target_name": "MilesianSchool"
+          }
+        ]
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Mind",
+        "source_name": "Mind",
+        "target_type": "PluralistSchool",
+        "target_name": "PluralistSchool",
+        "evidence": [
+          {
+            "text": "Anaxagoras … one of the elements was nous, i.e., mind.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "belongs_to",
+            "source_name": "Mind",
+            "target_name": "PluralistSchool"
+          }
+        ]
+      },
+      {
+        "type": "belongs_to",
+        "source_type": "Logos",
+        "source_name": "Logos",
+        "target_type": "EleaticSchool",
+        "target_name": "EleaticSchool",
+        "evidence": [
+          {
+            "text": "A fundamental idea in Heraclitus is logos … Heraclitus might have used a different meaning of the word with each usage in his book.",
+            "source_ontology": "Consolidated"
+          }
+        ],
+        "schema_source": [
+          "Presocratics-In-Brief"
+        ],
+        "provenance": [
+          {
+            "ontology": "Consolidated",
+            "original_relation": "belongs_to",
+            "source_name": "Logos",
+            "target_name": "EleaticSchool"
+          }
+        ]
+      }
+    ]
+  },
+  "consolidation_report": {
+    "entities": {
+      "merged": [
+        {
+          "canonical_id": "philosopher:thales",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Thales"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Thales"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:anaximander",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Anaximander"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Anaximander"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:anaximenes",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Anaximenes"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Anaximenes"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:xenophanes",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Xenophanes"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Xenophanes"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:heraclitus",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Heraclitus"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Heraclitus"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:pythagoras",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Pythagoras"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Pythagoras"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:parmenides",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Parmenides"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Parmenides"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:zeno",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Zeno of Elea"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Zeno"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:melissus",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Melissus"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Melissus"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:anaxagoras",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Anaxagoras"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Anaxagoras"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:empedocles",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Empedocles"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Empedocles"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:leucippus",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Leucippus"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Leucippus"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "philosopher:democritus",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Philosopher",
+              "name": "Democritus"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Philosopher",
+              "name": "Democritus"
+            }
+          ],
+          "final_type": "Philosopher",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "milesianschool:milesianschool",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "School",
+              "name": "Milesian school"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "MilesianSchool",
+              "name": "MilesianSchool"
+            }
+          ],
+          "final_type": "MilesianSchool",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "eleaticschool:eleaticschool",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "School",
+              "name": "Eleatic school"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "EleaticSchool",
+              "name": "EleaticSchool"
+            }
+          ],
+          "final_type": "EleaticSchool",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "pythagoreanschool:pythagoreanschool",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "School",
+              "name": "Pythagorean school"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "PythagoreanSchool",
+              "name": "PythagoreanSchool"
+            }
+          ],
+          "final_type": "PythagoreanSchool",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "sophistschool:sophistschool",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "School",
+              "name": "Sophist school"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "SophistSchool",
+              "name": "SophistSchool"
+            }
+          ],
+          "final_type": "SophistSchool",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "principle:indefinite",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Idea",
+              "name": "Apeiron as arche"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "Principle",
+              "name": "Indefinite"
+            }
+          ],
+          "final_type": "Principle",
+          "reason": "Explicit same_entity alignment group."
+        },
+        {
+          "canonical_id": "idea:anthropomorphic_gods",
+          "input_entities": [
+            {
+              "ontology": "Initial",
+              "type": "Idea",
+              "name": "Anthropomorphic gods"
+            },
+            {
+              "ontology": "Consolidated",
+              "type": "DivineConcept",
+              "name": "AnthropomorphicGods"
+            }
+          ],
+          "final_type": "DivineConcept",
+          "reason": "Explicit same_entity alignment group."
+        }
+      ],
+      "preserved": [
+        {
+          "canonical_id": "philosopher:socrates",
+          "name": "Socrates",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:water_as_arche",
+          "name": "Water as arche",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:air_as_arche",
+          "name": "Air as arche",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:fire_as_arche",
+          "name": "Fire as arche",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:numbers_as_fundamental",
+          "name": "Numbers as fundamental",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:being_one_unchanging",
+          "name": "Being is one and unchanging",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:philosophical_relativism",
+          "name": "Philosophical relativism",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:atomism",
+          "name": "Atomism",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "idea:four_roots_love_strife",
+          "name": "Four roots and Love and Strife",
+          "ontology": "Initial",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "philosopher:protagoras",
+          "name": "Protagoras",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "philosopher:gorgias",
+          "name": "Gorgias",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "philosopher:antiphon",
+          "name": "Antiphon",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "pluralistschool:pluralistschool",
+          "name": "PluralistSchool",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "atomistschool:atomistschool",
+          "name": "AtomistSchool",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "element:water",
+          "name": "Water",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "element:air",
+          "name": "Air",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "element:fire",
+          "name": "Fire",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "mind:mind",
+          "name": "Mind",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "logos:logos",
+          "name": "Logos",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "void:void",
+          "name": "Void",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        },
+        {
+          "canonical_id": "atom:atom",
+          "name": "Atom",
+          "ontology": "Consolidated",
+          "reason": "No same_entity alignment decision merges this input node."
+        }
+      ],
+      "unresolved": []
+    },
+    "relations": {
+      "merged": [
+        {
+          "final_relation": "member_of",
+          "source": "Thales",
+          "target": "MilesianSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Thales",
+              "target_name": "Milesian school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Thales",
+              "target_name": "MilesianSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "member_of",
+          "source": "Anaximander",
+          "target": "MilesianSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Anaximander",
+              "target_name": "Milesian school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Anaximander",
+              "target_name": "MilesianSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "member_of",
+          "source": "Anaximenes",
+          "target": "MilesianSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Anaximenes",
+              "target_name": "Milesian school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Anaximenes",
+              "target_name": "MilesianSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "member_of",
+          "source": "Parmenides",
+          "target": "EleaticSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Parmenides",
+              "target_name": "Eleatic school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Parmenides",
+              "target_name": "EleaticSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "member_of",
+          "source": "Zeno",
+          "target": "EleaticSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Zeno of Elea",
+              "target_name": "Eleatic school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Zeno",
+              "target_name": "EleaticSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "member_of",
+          "source": "Melissus",
+          "target": "EleaticSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Melissus",
+              "target_name": "Eleatic school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Melissus",
+              "target_name": "EleaticSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "member_of",
+          "source": "Pythagoras",
+          "target": "PythagoreanSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "member_of",
+              "source_name": "Pythagoras",
+              "target_name": "Pythagorean school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "member_of",
+              "source_name": "Pythagoras",
+              "target_name": "PythagoreanSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "belongs_to",
+          "source": "Indefinite",
+          "target": "MilesianSchool",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "belongs_to",
+              "source_name": "Apeiron as arche",
+              "target_name": "Milesian school"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "belongs_to",
+              "source_name": "Indefinite",
+              "target_name": "MilesianSchool"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        },
+        {
+          "final_relation": "critiques",
+          "source": "Xenophanes",
+          "target": "AnthropomorphicGods",
+          "input_relations": [
+            {
+              "ontology": "Initial",
+              "relation_type": "critiques",
+              "source_name": "Xenophanes",
+              "target_name": "Anthropomorphic gods"
+            },
+            {
+              "ontology": "Consolidated",
+              "relation_type": "critiques",
+              "source_name": "Xenophanes",
+              "target_name": "AnthropomorphicGods"
+            }
+          ],
+          "reason": "Same relation type and direction connect the same canonical endpoints."
+        }
+      ],
+      "preserved": [
+        {
+          "relation_type": "belongs_to",
+          "source": "Water as arche",
+          "target": "MilesianSchool",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Air as arche",
+          "target": "MilesianSchool",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Numbers as fundamental",
+          "target": "PythagoreanSchool",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Philosophical relativism",
+          "target": "SophistSchool",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Thales",
+          "target": "Water as arche",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Anaximander",
+          "target": "Indefinite",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Anaximenes",
+          "target": "Air as arche",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Heraclitus",
+          "target": "Fire as arche",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Pythagoras",
+          "target": "Numbers as fundamental",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Parmenides",
+          "target": "Being is one and unchanging",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Empedocles",
+          "target": "Four roots and Love and Strife",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Leucippus",
+          "target": "Atomism",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "proposes",
+          "source": "Democritus",
+          "target": "Atomism",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "influences",
+          "source": "Anaxagoras",
+          "target": "Socrates",
+          "ontology": "Initial",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Anaxagoras",
+          "target": "PluralistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Empedocles",
+          "target": "PluralistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Leucippus",
+          "target": "AtomistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Democritus",
+          "target": "AtomistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Protagoras",
+          "target": "SophistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Gorgias",
+          "target": "SophistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "member_of",
+          "source": "Antiphon",
+          "target": "SophistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_element",
+          "source": "Thales",
+          "target": "Water",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_element",
+          "source": "Anaximenes",
+          "target": "Air",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_element",
+          "source": "Heraclitus",
+          "target": "Fire",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_principle",
+          "source": "Anaximander",
+          "target": "Indefinite",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_mind",
+          "source": "Anaxagoras",
+          "target": "Mind",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_void",
+          "source": "Leucippus",
+          "target": "Void",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_void",
+          "source": "Democritus",
+          "target": "Void",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_atom",
+          "source": "Leucippus",
+          "target": "Atom",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "posits_atom",
+          "source": "Democritus",
+          "target": "Atom",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Water",
+          "target": "MilesianSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Air",
+          "target": "MilesianSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Mind",
+          "target": "PluralistSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        },
+        {
+          "relation_type": "belongs_to",
+          "source": "Logos",
+          "target": "EleaticSchool",
+          "ontology": "Consolidated",
+          "reason": "Preserved from an input ontology; no duplicate input relation."
+        }
+      ],
+      "unresolved": [],
+      "rejected": [
+        {
+          "type": "belongs_to",
+          "source_name": "Fire as arche",
+          "target_name": "MilesianSchool",
+          "reason": "Not supported by an input relation with the same type, direction, and canonical endpoints; excluded from the consolidated graph."
+        },
+        {
+          "type": "belongs_to",
+          "source_name": "Being is one and unchanging",
+          "target_name": "EleaticSchool",
+          "reason": "Not supported by an input relation with the same type, direction, and canonical endpoints; excluded from the consolidated graph."
+        },
+        {
+          "type": "belongs_to",
+          "source_name": "Four roots and Love and Strife",
+          "target_name": "PluralistSchool",
+          "reason": "Not supported by an input relation with the same type, direction, and canonical endpoints; excluded from the consolidated graph."
+        },
+        {
+          "type": "belongs_to",
+          "source_name": "Atomism",
+          "target_name": "AtomistSchool",
+          "reason": "Not supported by an input relation with the same type, direction, and canonical endpoints; excluded from the consolidated graph."
+        }
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "node_count": 40,
+      "relation_count": 43,
+      "duplicate_canonical_ids": [],
+      "missing_endpoints": [],
+      "invalid_node_types": [],
+      "invalid_relation_types": [],
+      "endpoint_type_mismatches": [],
+      "schema_signature_violations": [],
+      "duplicate_relations": [],
+      "issues": []
+    }
+  }
+}

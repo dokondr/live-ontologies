@@ -1,0 +1,20 @@
+name,description,parent,aliases
+Person,A human individual.,,
+Philosopher,A person recognized as a philosopher or philosophical thinker.,Person,
+School,A recognized philosophical school or tradition that groups related thinkers and ideas.,,
+Idea,"A philosophical concept, principle, or theory formulated by a philosopher.",Concept,
+Period,A historically defined time span relevant to philosophical activity.,,
+PreSocraticPhilosopher,"A philosopher belonging to the pre‑Socratic (early Greek) era, roughly 6th–5th centuries BCE, typically concerned with cosmology, the nature of the cosmos (arche), and natural explanations rather than mythic or theological accounts.",Philosopher,"EarlyGreekPhilosophy, PreSocratic, Presocratic"
+Fragment,"A surviving piece of a philosopher's work, often quoted or preserved in later authors' testimonia.",,
+Testimony,"A secondary source that reports or comments on the doctrines of earlier philosophers, such as the works of Plato, Aristotle, Diogenes Laërtius, etc.",,Testimonia
+Concept,An abstract notion or mental construct used in philosophical discourse.,,
+Element,A basic material constituent posited by early philosophers as the fundamental substance of the cosmos.,Idea,
+Cosmology,A philosophical study or theory concerning the origin and structure of the cosmos.,Idea,
+Force,"A principle or power (e.g., Love, Strife) that causes combination or separation of elements.",Idea,
+Atom,An indivisible particle proposed by atomist philosophers as the fundamental building block of matter.,Idea,
+Void,The empty space or non‑being that atomists assert exists alongside the full.,Idea,
+Mind,"The rational principle (nous) identified by some Presocratics as an unmixed, ordering factor of the cosmos.",Idea,
+EleaticPhilosopher,"A philosopher belonging to the Eleatic tradition, following or extending the ideas of Parmenides.",PreSocraticPhilosopher,
+PythagoreanPhilosopher,"A philosopher belonging to the Pythagorean tradition, emphasizing mathematical order and often doctrines of soul transmigration.",PreSocraticPhilosopher,
+Sophist,"A teacher of rhetoric and public speaking in ancient Greece, often contrasted with philosophers.",Person,
+TextCollection,"A curated anthology of fragments and testimonia (e.g., Diels‑Kranz (DK), Laks‑Most (LM)) that organize the surviving works of Presocratic thinkers.",,

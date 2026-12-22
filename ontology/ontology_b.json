@@ -1,0 +1,519 @@
+{
+  "nodes": [
+    {
+      "type": "Philosopher",
+      "name": "Thales",
+      "description": "Early Milesian philosopher who proposed water as the primary element of the cosmos.",
+      "aliases": [],
+      "evidence": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Anaximander",
+      "description": "Milesian thinker who posited the boundless (apeiron) as the fundamental principle of all things.",
+      "aliases": [],
+      "evidence": "They all attributed the arche … to, respectively, water, apeiron (the unlimited), and air.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Anaximenes",
+      "description": "Milesian philosopher who identified air as the primary substance of the world.",
+      "aliases": [],
+      "evidence": "They all attributed the arche … to, respectively, water, apeiron (the unlimited), and air.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Heraclitus",
+      "description": "Pre‑Socratic thinker who claimed fire to be the arche of the world and emphasized perpetual change.",
+      "aliases": [],
+      "evidence": "Heraclitus … is known for … attributing fire to be the arche of the world.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Xenophanes",
+      "description": "Ionian poet‑philosopher who criticized the anthropomorphic representation of the gods.",
+      "aliases": [],
+      "evidence": "Xenophanes is known for his critique of the anthropomorphism of gods.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Parmenides",
+      "description": "Founder of the Eleatic school, arguing that only being is, and change is illusory.",
+      "aliases": [],
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Zeno",
+      "description": "Eleatic philosopher famous for paradoxes defending Parmenides’ monism.",
+      "aliases": [],
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Melissus",
+      "description": "Eleatic thinker who defended Parmenides’ view that reality is unchanging and indivisible.",
+      "aliases": [],
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Anaxagoras",
+      "description": "Pluralist philosopher who introduced Nous (mind) as a cosmic ordering principle.",
+      "aliases": [],
+      "evidence": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Empedocles",
+      "description": "Pluralist thinker who described four elemental roots plus Love and Strife as forces.",
+      "aliases": [],
+      "evidence": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Leucippus",
+      "description": "Early atomist who asserted that void and indivisible atoms constitute reality.",
+      "aliases": [],
+      "evidence": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Democritus",
+      "description": "Atomist philosopher who elaborated the theory of indivisible atoms moving in the void.",
+      "aliases": [],
+      "evidence": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Pythagoras",
+      "description": "Founder of the Pythagorean school, emphasizing numbers as the underlying principle of reality.",
+      "aliases": [],
+      "evidence": "Pythagoras … established his school and acquired political influence.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Protagoras",
+      "description": "Prominent Sophist known for relativistic doctrines such as “Man is the measure of all things.”",
+      "aliases": [],
+      "evidence": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Gorgias",
+      "description": "Sophist who argued that non‑existence is impossible and that statements about it are meaningless.",
+      "aliases": [],
+      "evidence": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "Philosopher",
+      "name": "Antiphon",
+      "description": "Sophist who advocated natural law over civic law.",
+      "aliases": [],
+      "evidence": "Antiphon placed natural law against the law of the city.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "MilesianSchool",
+      "name": "MilesianSchool",
+      "description": "The early Presocratic group consisting of Thales, Anaximander and Anaximenes, focused on naturalistic explanations of the cosmos.",
+      "aliases": [],
+      "evidence": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "EleaticSchool",
+      "name": "EleaticSchool",
+      "description": "The Presocratic tradition founded by Parmenides and continued by Zeno and Melissus, emphasizing monism and the nature of being.",
+      "aliases": [],
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "PythagoreanSchool",
+      "name": "PythagoreanSchool",
+      "description": "The tradition associated with Pythagoras and his followers, emphasizing number, harmony and the transmigration of souls.",
+      "aliases": [],
+      "evidence": "Pythagoras … established his school and acquired political influence.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "PluralistSchool",
+      "name": "PluralistSchool",
+      "description": "A school represented by Anaxagoras and Empedocles that emphasizes a plurality of substances and forces in explaining the cosmos.",
+      "aliases": [],
+      "evidence": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "AtomistSchool",
+      "name": "AtomistSchool",
+      "description": "The Presocratic school of Democritus (and Leucippus) that posits indivisible atoms moving in a void.",
+      "aliases": [],
+      "evidence": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "SophistSchool",
+      "name": "SophistSchool",
+      "description": "The group of itinerant teachers and rhetoricians such as Protagoras, Gorgias, and Antiphon, known for argumentative relativism.",
+      "aliases": [],
+      "evidence": "The Sophists advanced philosophical relativism.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "Element",
+      "name": "Water",
+      "description": "Fundamental element proposed by Thales as the arche of the world.",
+      "aliases": [],
+      "evidence": "Thales … attributed … water as the arche.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "Element",
+      "name": "Air",
+      "description": "Fundamental element proposed by Anaximenes as the arche of the world.",
+      "aliases": [],
+      "evidence": "Anaximenes … attributed … air as the arche.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "Element",
+      "name": "Fire",
+      "description": "Fundamental element attributed by Heraclitus as the arche of the world.",
+      "aliases": [],
+      "evidence": "Heraclitus … attributing fire to be the arche of the world.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "Principle",
+      "name": "Indefinite",
+      "description": "The boundless substratum (apeiron) offered by Anaximander as the primary source of all things.",
+      "aliases": [
+        "apeiron"
+      ],
+      "evidence": "Anaximander … attributed the arche … to apeiron (the unlimited).",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "Mind",
+      "name": "Mind",
+      "description": "The intelligent, ordering principle (Nous) that initiates motion in the cosmos, as described by Anaxagoras.",
+      "aliases": [
+        "Nous"
+      ],
+      "evidence": "Anaxagoras … one of the elements was nous, i.e., mind, which is present in living things and causes motion.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "Logos",
+      "name": "Logos",
+      "description": "A rational, law‑like principle governing the cosmos, invoked by Heraclitus and Parmenides.",
+      "aliases": [],
+      "evidence": "A fundamental idea in Heraclitus is logos … Heraclitus might have used a different meaning of the word with each usage in his book.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "Void",
+      "name": "Void",
+      "description": "The empty space asserted by the atomists as a real constituent of the universe.",
+      "aliases": [],
+      "evidence": "Leucippus and Democritus … that only void and matter exist.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "Atom",
+      "name": "Atom",
+      "description": "Indivisible solid units of matter posited by the atomists as the ultimate building blocks of reality.",
+      "aliases": [],
+      "evidence": "Leucippus and Democritus … that only void and matter exist.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "DivineConcept",
+      "name": "AnthropomorphicGods",
+      "description": "The notion that gods are represented in human form, a view critiqued by Xenophanes.",
+      "aliases": [],
+      "evidence": "Xenophanes is known for his critique of the anthropomorphism of gods.",
+      "schema_source": "Presocratics-IEP"
+    }
+  ],
+  "relations": [
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Thales",
+      "target_type": "MilesianSchool",
+      "target_name": "MilesianSchool",
+      "evidence": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Anaximander",
+      "target_type": "MilesianSchool",
+      "target_name": "MilesianSchool",
+      "evidence": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Anaximenes",
+      "target_type": "MilesianSchool",
+      "target_name": "MilesianSchool",
+      "evidence": "Pre‑Socratic philosophy began in the 6th century BC with the three Milesians: Thales, Anaximander, and Anaximenes.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Pythagoras",
+      "target_type": "PythagoreanSchool",
+      "target_name": "PythagoreanSchool",
+      "evidence": "Pythagoras … established his school and acquired political influence.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Parmenides",
+      "target_type": "EleaticSchool",
+      "target_name": "EleaticSchool",
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Zeno",
+      "target_type": "EleaticSchool",
+      "target_name": "EleaticSchool",
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Melissus",
+      "target_type": "EleaticSchool",
+      "target_name": "EleaticSchool",
+      "evidence": "The Eleatic school (Parmenides, Zeno of Elea, and Melissus) followed in the 5th century BC.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Anaxagoras",
+      "target_type": "PluralistSchool",
+      "target_name": "PluralistSchool",
+      "evidence": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Empedocles",
+      "target_type": "PluralistSchool",
+      "target_name": "PluralistSchool",
+      "evidence": "Anaxagoras and Empedocles offered a pluralistic account of how the universe was created.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Leucippus",
+      "target_type": "AtomistSchool",
+      "target_name": "AtomistSchool",
+      "evidence": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Democritus",
+      "target_type": "AtomistSchool",
+      "target_name": "AtomistSchool",
+      "evidence": "Leucippus and Democritus are known for their atomism, and their views that only void and matter exist.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Protagoras",
+      "target_type": "SophistSchool",
+      "target_name": "SophistSchool",
+      "evidence": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Gorgias",
+      "target_type": "SophistSchool",
+      "target_name": "SophistSchool",
+      "evidence": "Prominent sophists include Protagoras, Gorgias, Hippias, Thrasymachus, …",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "member_of",
+      "source_type": "Philosopher",
+      "source_name": "Antiphon",
+      "target_type": "SophistSchool",
+      "target_name": "SophistSchool",
+      "evidence": "Antiphon placed natural law against the law of the city.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "posits_element",
+      "source_type": "Philosopher",
+      "source_name": "Thales",
+      "target_type": "Element",
+      "target_name": "Water",
+      "evidence": "Thales … attributed … water as the arche.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "posits_element",
+      "source_type": "Philosopher",
+      "source_name": "Anaximenes",
+      "target_type": "Element",
+      "target_name": "Air",
+      "evidence": "Anaximenes … attributed … air as the arche.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "posits_element",
+      "source_type": "Philosopher",
+      "source_name": "Heraclitus",
+      "target_type": "Element",
+      "target_name": "Fire",
+      "evidence": "Heraclitus … attributing fire to be the arche of the world.",
+      "schema_source": "Presocratics-IEP"
+    },
+    {
+      "type": "posits_principle",
+      "source_type": "Philosopher",
+      "source_name": "Anaximander",
+      "target_type": "Principle",
+      "target_name": "Indefinite",
+      "evidence": "Anaximander … attributed … apeiron (the unlimited).",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "posits_mind",
+      "source_type": "Philosopher",
+      "source_name": "Anaxagoras",
+      "target_type": "Mind",
+      "target_name": "Mind",
+      "evidence": "Anaxagoras … one of the elements was nous, i.e., mind, which is present in living things and causes motion.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "posits_void",
+      "source_type": "Philosopher",
+      "source_name": "Leucippus",
+      "target_type": "Void",
+      "target_name": "Void",
+      "evidence": "Leucippus and Democritus … that only void and matter exist.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "posits_void",
+      "source_type": "Philosopher",
+      "source_name": "Democritus",
+      "target_type": "Void",
+      "target_name": "Void",
+      "evidence": "Leucippus and Democritus … that only void and matter exist.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "posits_atom",
+      "source_type": "Philosopher",
+      "source_name": "Leucippus",
+      "target_type": "Atom",
+      "target_name": "Atom",
+      "evidence": "Leucippus and Democritus … that only void and matter exist.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "posits_atom",
+      "source_type": "Philosopher",
+      "source_name": "Democritus",
+      "target_type": "Atom",
+      "target_name": "Atom",
+      "evidence": "Leucippus and Democritus … that only void and matter exist.",
+      "schema_source": "Presocratic-Philosophy-SEP"
+    },
+    {
+      "type": "belongs_to",
+      "source_type": "Element",
+      "source_name": "Water",
+      "target_type": "MilesianSchool",
+      "target_name": "MilesianSchool",
+      "evidence": "Thales … attributed … water as the arche.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "belongs_to",
+      "source_type": "Element",
+      "source_name": "Air",
+      "target_type": "MilesianSchool",
+      "target_name": "MilesianSchool",
+      "evidence": "Anaximenes … attributed … air as the arche.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "belongs_to",
+      "source_type": "Principle",
+      "source_name": "Indefinite",
+      "target_type": "MilesianSchool",
+      "target_name": "MilesianSchool",
+      "evidence": "Anaximander … apeiron (the unlimited) as the primary principle.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "belongs_to",
+      "source_type": "Mind",
+      "source_name": "Mind",
+      "target_type": "PluralistSchool",
+      "target_name": "PluralistSchool",
+      "evidence": "Anaxagoras … one of the elements was nous, i.e., mind.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "belongs_to",
+      "source_type": "Logos",
+      "source_name": "Logos",
+      "target_type": "EleaticSchool",
+      "target_name": "EleaticSchool",
+      "evidence": "A fundamental idea in Heraclitus is logos … Heraclitus might have used a different meaning of the word with each usage in his book.",
+      "schema_source": "Presocratics-In-Brief"
+    },
+    {
+      "type": "critiques",
+      "source_type": "Philosopher",
+      "source_name": "Xenophanes",
+      "target_type": "DivineConcept",
+      "target_name": "AnthropomorphicGods",
+      "evidence": "Xenophanes is known for his critique of the anthropomorphism of gods.",
+      "schema_source": "Presocratics-In-Brief"
+    }
+  ]
+}
