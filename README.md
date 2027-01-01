@@ -140,6 +140,7 @@ This repository is an exploratory research prototype. Key engineering limitation
 Have thoughts on the architecture, ontology evolution, or the Presocratics demo? 
 
 **Join the conversation in GitHub Discussions:**
+
 https://github.com/dokondr/live-ontologies/discussions/
 
 or open an issue for bugs and technical questions.
