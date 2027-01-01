@@ -5,13 +5,16 @@
 Dmitrii Kondratev
 dokondr@gmail.com
 
-Live Ontologies Repository:   
+* **Live Ontologies Repository:**
 https://github.com/dokondr/live-ontologies 
 
-Presocratics Wiki with Live Ontologies :
+* **GitHub Discussions:**
+https://github.com/dokondr/live-ontologies/discussions/
+
+* **Presocratics Wiki with Live Ontologies:**
 https://dokondr.github.io/live-ontologies-wiki/ 
 
-Live Ontologies paper:
+* **Live Ontologies paper:**
 http://dokondr.github.io/papers/live-ontologies.pdf
 
 ## Overview
@@ -67,7 +70,7 @@ live-ontologies/
 │   ├── SchemaBuilder.ipynb         # Builds schema_1 -> schema_2 -> schema_3
 │   ├── OntologyBuilder.ipynb       # Extracts Instance A and Instance B
 │   ├── EntityAlignment.ipynb       # Runs entity alignment across instances
-│   ├── OntologyConsolidation.ipynb # Runs consolidation and deterministic 
+│   ├── OntologyConsolidation.ipynb # Runs consolidation and deterministic repair/validation)
 │   └── Graph&Wiki.ipynb            # Generates Markdown wiki files from consolidated_ontology.json
 ├── text/                           # Source texts (Brief, IEP, SEP, Wikipedia)
 ├── schema/                         # Generated schema JSON artifacts (schema_1..3.json)
@@ -104,7 +107,7 @@ export POLZA_API_KEY="your-api-key"
 
 Execute the notebooks in `create/` in sequence—or inspect the pre-generated JSON artifacts in `schema/` and `ontology/`:
 
-1. `create/SchemaBuilder.ipynb` — Creates `schema_1.json` from `text/Presocratics-In-Brief.txt` and evolves it to `schema_3.jsonthrough `Presocratics-IEP.txt` and `Presocratic-Philosophy-SEP.txt`.
+1. `create/SchemaBuilder.ipynb` — Creates `schema_1.json` from `text/Presocratics-In-Brief.txt` and evolves it to `schema_3.json` through `Presocratics-IEP.txt` and `Presocratic-Philosophy-SEP.txt`.
 2. `create/OntologyBuilder.ipynb` — Extracts `ontology_a.json` (under `schema_1`) and `ontology_b.json` (under `schema_3`) from `text/Pre-Socratic-Philosophy-Wikipedia.txt`.
 3. `create/EntityAlignment.ipynb` — Generates `ontology/entity_alignment.json` distinguishing `same_entity` groups from `distinct` pairs.
 4. `create/OntologyConsolidation.ipynb` — Produces `ontology/consolidated_ontology.json` and runs deterministic structural checks.
@@ -132,6 +135,12 @@ This repository is an exploratory research prototype. Key engineering limitation
 
 ---
 
+Feedback & Discussion
+
+Have thoughts on the architecture, ontology evolution, or the Presocratics demo? Join the conversation in GitHub Discussions or open an issue for bugs and technical questions.
+
+---
+
 ## Citation
 
 If you use this code or build on the Live Ontologies architecture, please cite:
@@ -145,3 +154,16 @@ If you use this code or build on the Live Ontologies architecture, please cite:
   url          = {http://dokondr.github.io/papers/live-ontologies.pdf}
 }
 ```
+
+
+---
+
+## License
+
+* **Code (`src/`, `create/`):** Released under the [MIT License](LICENSE).
+* **Paper & Original Documentation:** Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org).
+* **Sample Source Texts (`text/`):** Third-party texts included for experimental reproducibility (such as excerpts from Wikipedia, the *Internet Encyclopedia of Philosophy*, and the *Stanford Encyclopedia of Philosophy*) remain subject to the copyright and licensing terms of their respective authors and publishers.
+
+
+
+
